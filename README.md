@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org)(https://doi.org]
+[![DOI](https://zenodo.org)](https://doi.org)
 # Project Dynamic Protection — Open-Source Floquet Coherence Toy Model
 
 An open-source, dimensionless computational physics prototype exploring how periodic electromagnetic modulation (Floquet driving) and spatial potential gradients can suppress decoherence and stabilize open quantum systems in noisy, non-equilibrium environments.
