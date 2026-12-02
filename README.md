@@ -1,4 +1,3 @@
-10.5281/zenodo.24756352
 [![DOI](https://zenodo.org)(https://doi.org]
 # Project Dynamic Protection — Open-Source Floquet Coherence Toy Model
 
