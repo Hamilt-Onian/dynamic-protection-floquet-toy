@@ -3,7 +3,7 @@
 
 An open-source, dimensionless computational physics prototype exploring how periodic electromagnetic modulation (Floquet driving) and spatial potential gradients can suppress decoherence and stabilize open quantum systems in noisy, non-equilibrium environments.
 
-> **Scope & IP Notice:** This public repository provides general, dimensionless open-quantum-system numerical benchmarks and educational toy models (compatible with Python / JAX / QuTiP workflows). Specific industrial frequency recipes, chemical parameters, and hardware reactor geometries remain proprietary for Phase 2 commercialization.
+> **Scope:** This public repository covers Phase 1 only: general, dimensionless open-quantum-system numerical benchmarks and educational toy models (compatible with Python /JAX / QuTiP workflows), released under the MIT license. Physical reactor engineering, chemical process design, and lab testing are outside this repository and are not part of this Giveth fundraiser.
 ## Benchmark Result (`t = 60 T₀`)
 ![Benchmark Plot](dynamic_protection_poc.png)
 ## Resonance Sweep 
